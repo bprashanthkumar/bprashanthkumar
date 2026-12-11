@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Prashanth 👋
 
-<!--
-**bprashanthkumar/bprashanthkumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE student passionate about building software and solving problems.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- **Languages:** [Java, Python, C++]
+- **Tools:** Git, GitHub, VS Code, EXcel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm working on
+- Learning [ DSA / Python]
+
+## 📫 Contact
+- LinkedIn: [https://www.linkedin.com/in/prashanth-kumar-321b46417]
+- Email: [bprashanthkumar46@gmail.com]
